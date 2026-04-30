@@ -6,21 +6,21 @@ public class VeiculoDeLuxo extends CadastroVeiculos{
     public boolean isEsportivo(){
         return esportivo;
     }
-    public void setEsportivo(boolean sim){
-        esportivo = sim;
+    public void setEsportivo(boolean esportivo){
+        this.esportivo = esportivo;
     }
 
     public boolean isMotorista(){
         return motorista;
     }
-    public void setMotorista(boolean nao){
-        motorista = nao;
+    public void setMotorista(boolean motorista){
+        this.motorista = motorista;
     }
     public int getQtdLugares(){
         return qtdLugares;
     }
-    public void setQtdLugares(int pqtdlugares){
-        qtdLugares = pqtdlugares;
+    public void setQtdLugares(int qtdLugares){
+        this.qtdLugares = qtdLugares;
     }
 
 

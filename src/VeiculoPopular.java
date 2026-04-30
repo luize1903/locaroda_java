@@ -6,14 +6,14 @@ public class VeiculoPopular extends CadastroVeiculos{
         return dirHidraulica;
     }
 
-    public void setDirHidraulica(boolean sim){
-        dirHidraulica = sim;
+    public void setDirHidraulica(boolean dirHidraulica){
+        this.dirHidraulica = dirHidraulica;
     }
 
     public boolean isArCond() {
         return arCond;
     }
-    public void setArCond(boolean nao){
-        arCond = nao;
+    public void setArCond(boolean arCond){
+        this.arCond = arCond;
     }
 }

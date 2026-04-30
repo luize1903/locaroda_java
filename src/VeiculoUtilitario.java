@@ -12,13 +12,13 @@ public class VeiculoUtilitario extends CadastroVeiculos{
     public int getQtdLugares(){
         return qtdLugares;
     }
-    public void setQtdLugares(int pqtdlugares){
-        qtdLugares = pqtdlugares;
+    public void setQtdLugares(int qtdlugares){
+        this.qtdLugares = qtdlugares;
     }
     public int getCapCarga(){
         return capCarga;
     }
-    public void setCapCarga(int pcapCarga){
-        capCarga = pcapCarga;
+    public void setCapCarga(int capCarga){
+        this.capCarga = capCarga;
     }
 }
